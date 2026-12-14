@@ -75,6 +75,7 @@
     ".codex/skills/supply-chain-secure-install/agents/openai.yaml",
     ".codex/skills/supply-chain-secure-publish/SKILL.md",
     ".codex/skills/supply-chain-secure-publish/agents/openai.yaml",
+    ".envrc",
     ".gitignore",
     ".pre-commit-config.yaml",
     "AGENTS.md",
@@ -98,6 +99,7 @@
     "packaging/homebrew/README.md",
     "pkg/.gitkeep",
     "scripts/build-homebrew-release.sh",
-    "scripts/render-homebrew-formula.sh"
+    "scripts/render-homebrew-formula.sh",
+    "verification/Smoke.lean"
   ]
 }
